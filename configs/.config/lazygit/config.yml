@@ -1,0 +1,31 @@
+git:
+  diffRenderers:
+    - command: delta --dark --paging=never
+gui:
+  theme:
+    activeBorderColor:
+      - "#b5c8e3"
+      - bold
+    inactiveBorderColor:
+      - "#c0c7d2"
+    searchingActiveBorderColor:
+      - "#dcbddb"
+      - bold
+    optionsTextColor:
+      - "#c4c6cd"
+    selectedLineBgColor:
+      - "#292a2c"
+    inactiveViewSelectedLineBgColor:
+      - bold
+    cherryPickedCommitFgColor:
+      - "#c4c6cd"
+    cherryPickedCommitBgColor:
+      - "#dcbddb"
+    markedBaseCommitFgColor:
+      - "#dcbddb"
+    markedBaseCommitBgColor:
+      - "#ffb4ab"
+    unstagedChangesColor:
+      - "#ffb4ab"
+    defaultFgColor:
+      - "#e4e2e4"
