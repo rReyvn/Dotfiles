@@ -16,6 +16,8 @@
 "Mod+Shift+R" = "spawn:noctalia msg plugin noctalia/screen_recorder:service all toggle"
 "Mod+Shift+Backspace" = "spawn:noctalia msg panel-toggle session"
 "Alt+Tab" = "spawn:noctalia msg window-switcher hold"
+"Mod+period" = "spawn:noctalia msg panel-toggle launcher '/emo '"
+"Mod+Shift+W" = "spawn:noctalia msg panel-toggle launcher '/win '"
 
 # Focus & Move navigation
 "Mod+H" = "window-focus-left"
@@ -81,5 +83,5 @@
 "XF86AudioPlay" = "spawn:noctalia msg media toggle"
 "XF86AudioNext" = "spawn:noctalia msg media next"
 "XF86AudioPrev" = "spawn:noctalia msg media previous"
-"XF86MonBrightnessDown" = { action = "spawn:noctalia msg brightness-down 5", allow_when_locked = true }
 "XF86MonBrightnessUp" = { action = "spawn:noctalia msg brightness-up 5", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn:noctalia msg brightness-down 5", allow_when_locked = true }
