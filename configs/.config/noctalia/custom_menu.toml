@@ -41,3 +41,11 @@ global = true
 command = "printf 'Toggle HDMI-A-1\\tToggle external monitor (HDMI-A-1)\\n'"
 exec = "case \"{selection}\" in \"Toggle HDMI-A-1\"*) umbriel msg output-toggle:HDMI-A-1 ;; esac"
 
+# Screenshot
+[shell.launcher.dmenu.entry.screenshot]
+label = "Screenshot"
+prefix = "ss"
+glyph = "camera"
+global = false
+command = "printf 'Screenshot Fullscreen\\tCapture full screen\\nScreenshot Region\\tCapture selected region\\n'"
+exec = "case \"{selection}\" in \"Screenshot Fullscreen\"*) noctalia msg screenshot-fullscreen ;; \"Screenshot Region\"*) noctalia msg screenshot-region ;; esac"
