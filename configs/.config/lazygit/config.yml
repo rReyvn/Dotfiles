@@ -1,6 +1,13 @@
 git:
   diffRenderers:
     - command: delta --dark --paging=never
+customCommands:
+  - key: '<c-a>'
+    context: 'files'
+    description: 'Generate commit message with Antigravity'
+    loadingText: 'Opening Antigravity commit generator...'
+    command: 'bash ~/.config/lazygit/generate-commit.sh'
+    output: terminal
 gui:
   theme:
     activeBorderColor:
