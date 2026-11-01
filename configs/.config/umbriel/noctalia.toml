@@ -1,25 +1,44 @@
 [colors]
-background = "#1f2021FF"
-text_primary = "#e4e2e4FF"
-text_muted = "#c4c6cdFF"
-accent_primary = "#b5c8e3FF"
-accent_secondary = "#c0c7d2FF"
-warning = "#dcbddbFF"
+background = "#1f1f1fFF"
+text_primary = "#e2e2e2FF"
+text_muted = "#c6c6c6FF"
+accent_primary = "#a2c9ffFF"
+accent_secondary = "#bbc7dbFF"
+warning = "#d8bde3FF"
 error = "#ffb4abFF"
-insert_hint = "#dcbddb80"
-backdrop = "#43474cFF"
+insert_hint = "#d8bde380"
+backdrop = "#474747FF"
 
 [colors.border]
-focused = "#b5c8e3FF"
-unfocused = "#43474cFF"
-outer = "#131315FF"
+focused = "#a2c9ffFF"
+unfocused = "#474747FF"
+outer = "#131313FF"
 
 [colors.overview]
-background_tint = "#13131588"
-badge = "#b5c8e3FF"
-workspace_background = "#131315FF"
+background_tint = "#13131388"
+badge = "#a2c9ffFF"
+workspace_background = "#131313FF"
+
+[colors.tab_bar]
+background = "#1f1f1fFF"
+text = "#c6c6c6FF"
+active = "#a2c9ffFF"
+active_text = "#00315bFF"
+active_unfocused = "#474747FF"
+active_unfocused_text = "#e2e2e2FF"
+urgent = "#ffb4abFF"
+urgent_text = "#690005FF"
+
+[colors.title_bar]
+background = "#1f1f1fFF"
+background_unfocused = "#131313FF"
+text = "#e2e2e2FF"
+text_unfocused = "#c6c6c6FF"
+close = "#ffb4abFF"
+maximize = "#a2c9ffFF"
+minimize = "#bbc7dbFF"
 
 [[window_rule]]
 match.is_scratchpad = true
-border_color_focused = "#dcbddbFF"
-border_color_unfocused = "#442e46FF"
+border_color_focused = "#d8bde3FF"
+border_color_unfocused = "#533f5eFF"

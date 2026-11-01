@@ -19,10 +19,6 @@ default_position = { x = 0, y = 0, anchor = "bottom_right" }
 default_focused = false
 default_pinned = true
 
-# Terminal scratchpad
-[animation.scratchpad]
-maximize = true
-
 [[scratchpad]]
 name = "terminal-scratchpad"
 spawn_when_empty = "kitty --class terminal-scratchpad"
