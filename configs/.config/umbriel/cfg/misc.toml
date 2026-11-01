@@ -4,6 +4,7 @@ border_width = 2                                # Inner border width, 0-100 logi
 outer_border_width = 0                          # Optional outer ring, 0-100 logical pixels
 corner_radius = 10                              # Radius of the final decorated edge, 0-100
 drag_opacity = 0.75                             # Window opacity during a tiled or floating drag
+opaque_fullscreen = false                       # Allow fullscreen windows with opacity to preserve transparency
 
 [appearance.blur]
 enabled = false                                  # Disable blur and release per-output effect buffers

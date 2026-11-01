@@ -26,6 +26,6 @@ spawn_when_empty = "kitty --class terminal-scratchpad"
 [[window_rule]]
 match.app_id = "^terminal-scratchpad$"
 default_scratchpad = "terminal-scratchpad"
-default_floating_size = { width = 1.0, height = 1.0 }
+default_fullscreen = true
 opacity = 0.8
 
