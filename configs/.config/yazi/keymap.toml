@@ -5,6 +5,12 @@ for  = "linux"
 desc = "Cd to Dotfiles"
 
 [[mgr.prepend_keymap]]
+on   = [ "g", "D" ]
+run  = "cd ~/Dev"
+for  = "linux"
+desc = "Cd to Dev"
+
+[[mgr.prepend_keymap]]
 on   = [ "g", "1" ]
 run  = "cd /mnt/Linux-HDD"
 for  = "linux"

@@ -39,7 +39,7 @@ prefix = "mon"
 glyph = "device-desktop"
 global = true
 command = "printf 'Toggle HDMI-A-1\\tToggle external monitor (HDMI-A-1)\\n'"
-exec = "case \"{selection}\" in \"Toggle HDMI-A-1\"*) umbriel msg output-toggle:HDMI-A-1 ;; esac"
+exec = "case \"{selection}\" in \"Toggle HDMI-A-1\"*) umbriel msg output-toggle HDMI-A-1 ;; esac"
 
 # Screenshot
 [shell.launcher.dmenu.entry.screenshot]

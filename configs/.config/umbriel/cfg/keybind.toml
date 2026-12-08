@@ -4,8 +4,10 @@
 "Mod+T" = "scratchpad-toggle terminal-scratchpad"
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Q" = "window-close"
-"Mod+E" = "spawn nautilus"
+"Mod+E" = "spawn luciole"
+"Mod+Alt+E" = "spawn nautilus"
 "Mod+B" = "spawn brave-origin"
+"Mod+N" = "spawn obsidian"
 "Mod+Alt+B" = "spawn firefox"
 
 # Noctalia Integration

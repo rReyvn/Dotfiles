@@ -67,6 +67,7 @@ docker-compose ? podman-compose
 7zip
 ttf-jetbrains-mono-nerd
 adw-gtk-theme
+xdg-desktop-portal-gnome
 gnome-disk-utility
 gnome-keyring
 nautilus
